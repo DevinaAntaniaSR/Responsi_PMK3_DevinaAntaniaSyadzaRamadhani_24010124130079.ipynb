@@ -1,2 +1,0 @@
-# Responsi_PMK3_DevinaAntaniaSyadzaRamadhani_24010124130079.ipynb
-Repository ini berisi notebook dan dataset UAS Praktikum Matematika Komputasi 3 oleh Devina Antania Syadza Ramadhani (24010124130079), S1 Matematika Undip: klasifikasi dampak media sosial (Negative/Neutral/Beneficial) dengan Logistic Regression, KNN, SVM, dan Random Forest, mencakup preprocessing, visualisasi, evaluasi, dan analisis.
